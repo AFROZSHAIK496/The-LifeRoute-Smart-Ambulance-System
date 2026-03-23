@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.hospital-marker {
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.3));
+}
+
+.hospital-marker.selected {
+  filter: drop-shadow(0 0 4px rgba(255, 0, 0, 0.7));
+}
+
+.start-marker {
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.3));
+}
